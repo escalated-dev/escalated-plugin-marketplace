@@ -1,6 +1,7 @@
 {
   "name": "@escalated-dev/plugin-marketplace",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Plugin marketplace browser and installer — TypeScript SDK version",
   "main": "build/index.js",
   "types": "build/index.d.ts",

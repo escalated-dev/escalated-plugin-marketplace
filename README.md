@@ -61,4 +61,4 @@ This plugin adds a plugin catalogue to the Escalated admin, with one-click insta
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
